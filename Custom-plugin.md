@@ -1,6 +1,6 @@
 It's possible to write a custom plugin, there is a short tutorial how to do it.
 
-At first it's recommended to have cloned repository with runnable application (CLI). In directory with other plugins create a directory with your plugin name (in this example we create a plugin named `dummy`).
+At first it's recommended to have cloned repository with runnable application (CLI). In directory where the other plugins are create a directory with your plugin name (in this example we create a plugin named `dummy`).
 
 ```
 $ mkdir dummy && cd dummy
