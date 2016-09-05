@@ -23,7 +23,7 @@ class DummyApi : public cece::plugin::Api { };
 CECE_DEFINE_PLUGIN(dummy, DummyApi)
 ```
 
-Next step is including the plugin in build tree. There's a CMake variable `CECE_PLUGINS_CUSTOM` which contains a list of additional plugins (default is empty) that are built with standard plugins. You can set it from terminal or from GUI.
+Next step includes the plugin in the build tree. There's a CMake variable `CECE_PLUGINS_CUSTOM` which contains a list of additional plugins (default is empty) that are built with standard plugins. You can set it from terminal or from GUI.
 
 `$ cmake -DCECE_PLUGINS_CUSTOM=dummy ..`
 
